@@ -1,0 +1,27 @@
+﻿query_id,query,relevant_image_ids,split
+Q002,les femmes qui dansent,al_2K194_51_01.jpg,val
+Q003,les soldats dans la forêt,al_2K194_15_01.jpg,val
+Q004,le divertissement,al_2K194_15_04.jpg|al_2K194_16_03.jpg,val
+Q005,Des soldats africains distribuant de la nourriture,al_2K194_15_02.jpg,val
+Q006,femmes africaines,al_2K194_15_03.jpg|al_2K194_28_01.jpg|al_2K194_28_02.jpg,val
+Q007,tente traditionnelle africaine,al_2K194_16_02.jpg|al_2K194_22_03.jpg,val
+Q008,Un médecin et des infirmiers devant une tente,al_2K194_16_04.jpg,val
+Q009,Un foyer,al_2K194_22_01.jpg,val
+Q010,Un arbre,al_2K194_22_02.jpg,val
+Q011,Un champ vide,al_2K194_22_04.jpg,val
+Q012,Un maison,al_2K194_28_03.jpg,val
+Q013,le personnes rassemblées,al_2K194_34_01.jpg,val
+Q014,une maison devant des gens,al_2K194_51_02.jpg,val
+Q015,un bâtiment,al_2K194_51_03.jpg,val
+Q016,les soldats dans la forêt et près de la rivière,al_2K194_06_01.jpg|al_2K194_06_02.jpg|al_2K194_06_04.jpg|al_2K194_07_01.jpg|al_2K194_20_03.jpg,test
+Q017,les soldats et les Africains,al_2K194_06_03.jpg,test
+Q018,les gens et les soldats qui attendent sur le quai,al_2K194_11_01.jpg,test
+Q019,la fille qui vend des légumes,al_2K194_29_01.jpg,test
+Q020,les arbres et la rivière,al_2K194_20_01.jpg|al_2K194_20_02.jpg|al_2K194_37_02.jpg,test
+Q021,les soldats au repos,al_2K194_20_03.jpg|al_2K194_29_04.jpg,test
+Q022,Membres d’une tribu africaine devant leurs tentes traditionnelles,al_2K194_29_03.jpg|al_2K194_30_01.jpg|al_2K194_30_02.jpg,test
+Q023,des personnes portant des charges,al_2K194_30_03.jpg|al_2K194_37_03.jpg|al_2K194_37_04.jpg,test
+Q024,les soldats et le chien devant la tente,al_2K194_30_04.jpg|al_2K194_49_01.jpg,test
+Q025,habitations traditionnelles africaines en forme de tente,al_2K194_20_04.jpg|al_2K194_29_02.jpg,test
+Q026,la bateaux sur la rivière,al_2K194_30_05.jpg,test
+Q027,une femme,al_2K194_37_01.jpg,test

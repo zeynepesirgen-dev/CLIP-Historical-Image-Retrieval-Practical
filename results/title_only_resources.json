@@ -1,0 +1,11 @@
+{
+  "model": "Projection LoRA",
+  "caption_mode": "title_only",
+  "training_s": 5.661123234996921,
+  "total_parameters": 151286529,
+  "trainable_parameters": 9216,
+  "trainable_percent": 0.006091751896826187,
+  "best_epoch": 2,
+  "best_val_MRR": 0.2049587758517712,
+  "gpu_peak_allocated_mib": 644.23486328125
+}
