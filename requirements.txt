@@ -1,0 +1,12 @@
+# Original final execution had open_clip_torch==2.32.0 and torch==2.14.1+cu130.
+# Use a torch/torchvision pair appropriate to the target CUDA or CPU runtime.
+# Other original package versions were not logged; this is a dependency list, not a lockfile.
+open_clip_torch==2.32.0
+torch
+torchvision
+numpy
+pandas
+Pillow
+scikit-learn
+matplotlib
+psutil
