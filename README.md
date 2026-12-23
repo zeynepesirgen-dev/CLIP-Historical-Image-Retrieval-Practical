@@ -20,10 +20,23 @@ The local dataset is a 163-image EyCon subset. Its original catalogue records co
 | Validation | 20 | 7 | 14 |
 | Test | 24 | 8 | 12 |
 
-- EyCon source project: https://eycon.huma-num.fr/s/en/page/accueil
-- Dataset paper: Giardinetti et al. (2024), [The EyCon Dataset: A Visual Corpus of Early Conflict Photography](https://doi.org/10.5334/johd.213).
-- Dataset records and documentation: https://doi.org/10.5281/zenodo.11449122
-- `data/split_assignments.csv` contains the exact archive image IDs, partition/group assignments, and hash of decoded RGB image pixels. `data/queries.csv` contains the 26 student-authored queries and annotated relevant IDs.
+The historical images used in this project were obtained
+from the publicly available EyCon dataset.
+
+- EyCon source project:
+  https://eycon.huma-num.fr/s/en/page/accueil
+- Dataset paper: Giardinetti et al. (2024),
+  [The EyCon Dataset: A Visual Corpus of Early Conflict Photography](https://doi.org/10.5334/johd.213).
+- Dataset version: v3 (June 2024)
+- Source file: `Eycon_dataset1.zip`
+- Dataset DOI: https://doi.org/10.5281/zenodo.11449122
+- Dataset URL: https://zenodo.org/records/11449122?preview_file=Eycon_dataset1.zip
+- License: CC BY 4.0 (item-specific conditions may apply).
+- `data/split_assignments.csv` contains the exact archive
+  image IDs, partition/group assignments, and hashes of
+  decoded RGB image pixels.
+- `data/queries.csv` contains the 26 student-authored
+  queries and annotated relevant image IDs.
 
 **Access limitation:** the source URLs and rights fields for these 163 locally collected records were not populated in the local manifest. The precise item-level retrieval/accession mapping and original file versions have not been externally verified. Check archival reuse conditions and verify file identity with the hashes before use. The repository deliberately excludes archive images, original or extracted catalogue texts, private paths, and illustrative image montages. Do not treat the archive's online availability or the data paper's licence as proof of reuse permission for each scan. Sensitive colonial imagery, historical terminology and incomplete provenance warrant care. The labelled queries are an internal pilot, not expert-validated annotations.
 
